@@ -1,0 +1,19 @@
+[package]
+name = "wikipedia-lorem"
+version = "1.0.0"
+description = "Wikipedia-powered lorem ipsum CLI"
+edition = "2021"
+
+[[bin]]
+name = "lorem"
+path = "src/main.rs"
+
+[dependencies]
+ureq = "2"
+serde_json = "1"
+rand = "0.8"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
